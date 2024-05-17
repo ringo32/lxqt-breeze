@@ -116,14 +116,18 @@ QMenu > QToolButton {
 /* the menu button on the panel */
 QToolButton#MainMenu {
     color: @font-color;
-    margin: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 0;
     border-top: 3px solid transparent;
     qproperty-icon: url(mainmenu.svg);
 }
 
 QToolButton#MainMenu:hover {
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
 }
 
 /* search field */
@@ -173,21 +177,25 @@ QToolButton#MainMenu:hover {
  */
 
 #TaskBar QToolButton {
-    margin: 3px;
-    padding-top: 2px;
-    border-top: 3px solid @taskbar-inactive-indicator-color;
-    color: @font-inactive-color;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
+    border-top: 3px solid @task-color-full;
+    background: @task-color-low;
+    color: @font-color;
 }
 
 #TaskBar QToolButton:on {
     border-top: 3px solid @accent-color-full;
+    background: @accent-color-low;
     color: @font-color;
 }
 
 #TaskBar QToolButton:hover,
 #TaskBar QToolButton[urgent="true"]:hover {
-    border-top: 3px solid @accent-color-full;
-    background: @accent-color-low;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
     color: @font-color;
 }
 
@@ -213,14 +221,18 @@ QToolButton#MainMenu:hover {
 }
 
 #QuickLaunch QToolButton{
-    margin: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 1px; /* this influences downwards shift of icons */
     border-top: 3px solid transparent;
     color: @font-inactive-color;
 }
 
 #QuickLaunch QToolButton:hover{
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
     color: @font-color;
 }
 
@@ -230,14 +242,18 @@ QToolButton#MainMenu:hover {
  */
 
 #VolumePlugin QToolButton {
-    margin: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 1px;
     border-top: 3px solid transparent;
     color: @font-inactive-color;
 }
 
 #VolumePlugin QToolButton:hover {
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
 }
 
 VolumePopup {
@@ -303,7 +319,10 @@ VolumePopup  > QSlider::sub-page:vertical {
  */
 
 #DesktopSwitch QToolButton{
-    margin: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 0px; /* this influences downwards shift of text */
     border-top: 3px solid transparent;
     color: @font-inactive-color;
@@ -311,13 +330,15 @@ VolumePopup  > QSlider::sub-page:vertical {
 
 #DesktopSwitch QToolButton:hover,
 #DesktopSwitch QToolButton[urgent="true"]:hover {
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
     color: @font-color;
 }
 
 #DesktopSwitch QToolButton:on,
 #DesktopSwitch QToolButton[urgent="true"]:on {
     border-top: 3px solid @accent-color-full;
+    background: @accent-color-low;
     color: @font-color;
 }
 
@@ -332,15 +353,18 @@ VolumePopup  > QSlider::sub-page:vertical {
  */
 
 #LXQtMountPlugin QToolButton{
-    margin-top: 3px;
-    margin-bottom: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 0; /* this influences downwards shift of icons */
     border-top: 3px solid transparent;
     color: @font-inactive-color;
 }
 
 #LXQtMountPlugin QToolButton:hover{
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
     color: @font-color;
 }
 
@@ -398,7 +422,10 @@ VolumePopup  > QSlider::sub-page:vertical {
  */
 
 #ShowDesktop {
-    margin: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 1px;
     padding-left: 2px;
     border-top: 3px solid transparent;
@@ -406,7 +433,8 @@ VolumePopup  > QSlider::sub-page:vertical {
 }
 
 #ShowDesktop:hover{
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
     color: @font-color;
 }
 
@@ -417,7 +445,10 @@ VolumePopup  > QSlider::sub-page:vertical {
 
 #KbIndicator > QLabel {
     border-top: 3px solid transparent;
-    margin: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 0; /* this influences downwards shift of text */
     color: @font-inactive-color;
 }
@@ -469,19 +500,32 @@ VolumePopup  > QSlider::sub-page:vertical {
    above definitions made specifically for the "+" button */
 
 #StatusNotifier StatusNotifierButton {
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     border: none;
     border-top: 3px solid transparent;
     border-radius: 0;
-    padding-top: 0; /* this influences downwards shift of icons */
-    margin: 3px;
+    padding-top: @panel-tray-vert-margin;
+    padding-bottom: @panel-tray-vert-margin;
+    padding-left: @panel-tray-hori-margin;
+    padding-right: @panel-tray-hori-margin;
 }
 
 #StatusNotifier StatusNotifierButton:hover {
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     border: none;
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
     border-radius: 0;
-    padding-top: 0; /* this influences downwards shift of icons */
-    background: transparent;
+    padding-top: @panel-tray-vert-margin;
+    padding-bottom: @panel-tray-vert-margin;
+    padding-left: @panel-tray-hori-margin;
+    padding-right: @panel-tray-hori-margin;
 }
 
 #Tray {
@@ -490,13 +534,13 @@ VolumePopup  > QSlider::sub-page:vertical {
 }
 
 TrayIcon {
-    margin-left: 3px;
-    margin-right: 3px;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
 }
 
 TrayIcon:hover {
-    margin-left: 3px;
-    margin-right: 3px;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
 }
 
 
@@ -536,17 +580,21 @@ TrayIcon:hover {
  */
 
 #WorldClock {
-    border-top: 3px transparent;
-    margin-top: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
 }
 
 #WorldClock:hover{
-    border-top: 3px solid @accent-color-medium;
+    border-top: 3px solid @focus-color-full;
+    background: @focus-color-low;
     color: @font-color;
 }
 
 #WorldClockContent {
     margin: 2px;
+    margin-left: 4px;
+    margin-right: 4px;
     margin-top: 4px; /* this influences downwards shift of text */
     color: @font-color;
 }
@@ -678,11 +726,14 @@ QCalendarWidget QAbstractItemView:disabled {
  */
 
 #Backlight {
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     border: none;
     border-top: 3px solid transparent;
     border-radius: 0;
     padding-top: 0; /* this influences downwards shift of icons */
-    margin: 3px;
     qproperty-icon: url(/brightness.svg);
     qproperty-iconSize: 24px;
 }
@@ -755,7 +806,10 @@ QCalendarWidget QAbstractItemView:disabled {
  */
 
 #DirectoryMenu {
-    margin: 3px;
+    margin-top: @panel-item-vert-margin;
+    margin-bottom: @panel-item-vert-margin;
+    margin-left: @panel-item-hori-margin;
+    margin-right: @panel-item-hori-margin;
     padding-top: 0; /* this influences downwards shift of icons */
     border-top: 3px solid transparent;
     color: @font-inactive-color;

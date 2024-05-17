@@ -1,0 +1,60 @@
+#!SCHEME:dark
+# main accent colors
+@accent-color-low:rgba(123, 136, 255, 33%)
+@accent-color-medium:rgba(123 , 136, 255, 50%)
+@accent-color-full:rgba(123, 136, 255, 100%)
+# focus accent colors
+@focus-color-low:rgba(207, 84, 208, 33%)
+@focus-color-medium:rgba(207, 84, 208, 50%)
+@focus-color-full:rgba(207, 84, 208, 100%)
+# urgent hint colors
+@urgent-color-full:rgba(204, 99, 9, 100%)
+@urgent-color-medium:rgba(204, 99, 9, 50%)
+@urgent-color-low:rgba(204, 99, 9, 33%)
+# taskbar button unfocused colors
+@task-color-full:rgba(96, 98, 103, 100%)
+@task-color-low:rgba(96, 98, 103, 33%)
+# generic element background color
+@widget-bg-color:#2a2e32
+# header areas for calendar and context menus
+@widget-header-background:#303439
+@widget-header-border-color:#484c4f
+# border color for menus and popups
+@widget-border-color:#32373c
+# start menu search box
+@menu-search-border-color:#5e6061
+@menu-search-padding:6px
+# start menu and runner search box bg color
+@entry-bg-color:#1b1e20
+# main menu outer padding
+@menu-margin:3px
+# separator lines in start an context menus
+@menu-separator-color:#484c4f
+# font colors
+@font-color:#fcfcfc
+@font-inactive-color:#939597
+@font-selected-color:#fcfcfc
+# tooltip popups
+@popup-border-color:#33373d
+@popup-bg-color:#2a2e32
+# volume and backlight slider popups
+@slider-knob-bg-color:#31363b
+@slider-knob-border-color:#7a7c7f
+@slider-trunk-bg-color:#3b3e41
+@slider-trunk-border-color:#595c5f
+# notification buttons
+@notification-button-border-color:#6d7174
+@notification-button-bg-color:#31363b
+# corner radius of menus
+@menu-corner-radius:0
+# outer padding of menus
+@menu-padding:2px
+# corner radius for inner elements like buttons
+@button-corner-radius:2px
+# notification corner radius
+@notification-corner-radius:2px
+# panel button margins
+@panel-item-vert-margin:0
+@panel-item-hori-margin:2px
+@panel-tray-vert-margin:5px
+@panel-tray-hori-margin:1px
